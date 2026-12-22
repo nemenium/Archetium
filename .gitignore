@@ -1,0 +1,9 @@
+.VSCodeCounter
+cmake-build-debug
+.idea
+assets
+.harper-dictionary.txt
+.cptr
+Icon?
+.DS_Store
+desktop.ini
